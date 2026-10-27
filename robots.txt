@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.freesoftinc.com/sitemap.xml
+Sitemap: https://freesoftinc.com/sitemap.xml
