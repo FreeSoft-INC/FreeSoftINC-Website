@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Architecture & Manifest V3 | FreeSoft INC.</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-66030J20D4"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-66030J20D4');
+    </script>
+
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <meta name="description" content="Review the FreeSoft INC. security architecture: TLS 1.3 encryption, ephemeral media processing, Manifest V3 browser compliance, and zero logging." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://freesoftinc.com/security" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://freesoftinc.com/security" />
+    <meta property="og:title" content="Security Architecture & Manifest V3 | FreeSoft INC." />
+    <meta property="og:description" content="TLS 1.3 encryption, ephemeral media processing, and Manifest V3 browser extension compliance." />
+    <meta property="og:image" content="https://freesoftinc.com/images/og-image.png" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #f8fafc;
+            color: #334155;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-blue-100 selection:text-blue-900">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 py-3.5">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between">
+            <a href="/" class="flex-shrink-0 py-1">
+                <span class="text-2xl font-extrabold tracking-tight text-slate-800">FreeSoft<span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-cyan-500 ml-1">INC.</span></span>
+            </a>
+            <div class="flex flex-wrap items-center gap-5 text-sm font-semibold text-slate-600">
+                <a href="/" class="hover:text-blue-600 transition-colors">Home</a>
+                <a href="/products" class="hover:text-blue-600 transition-colors">Products</a>
+                <a href="/about" class="hover:text-blue-600 transition-colors">About</a>
+                <a href="/security" class="text-blue-600">Security</a>
+                <a href="/contact" class="hover:text-blue-600 transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-6 lg:px-8 pt-32 pb-24">
+        <div class="max-w-3xl mb-14">
+            <span class="text-xs font-bold uppercase tracking-wider text-blue-600">Trust &amp; Infrastructure</span>
+            <h1 class="mt-2 text-3xl md:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+                Security Architecture &amp; Manifest V3 Standards
+            </h1>
+            <p class="mt-5 text-lg text-slate-600 leading-relaxed">
+                Security at FreeSoft INC. is enforced at the architectural level across our web services and official browser extensions. By avoiding persistent user accounts and minimizing permission scopes, we eliminate entire classes of data exposure.
+            </p>
+        </div>
+
+        <!-- Technical Pillars -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+            <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
+                <div class="w-11 h-11 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-blue-600 mb-5">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                    </svg>
+                </div>
+                <h2 class="text-xl font-bold text-slate-900 mb-3">Manifest V3 Extension Sandboxing</h2>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Every browser extension in our <a href="/products" class="text-blue-600 font-semibold hover:underline">official software catalog</a> is built strictly on the <strong>Manifest V3 specification</strong>. Code executes exclusively inside local browser sandboxes without remotely hosted scripts, background history inspection, or third-party ad injection.
+                </p>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
+                <div class="w-11 h-11 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-blue-600 mb-5">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                    </svg>
+                </div>
+                <h2 class="text-xl font-bold text-slate-900 mb-3">TLS 1.3 Transport Encryption</h2>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    All web endpoints across the <a href="/" class="text-blue-600 font-semibold hover:underline">FreeSoft INC. platform</a> and associated utility domains enforce HTTPS with <strong>TLS 1.3 transport encryption</strong>, HSTS headers, and edge DDoS mitigation through Cloudflare infrastructure.
+                </p>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
+                <div class="w-11 h-11 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-blue-600 mb-5">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4"></path>
+                    </svg>
+                </div>
+                <h2 class="text-xl font-bold text-slate-900 mb-3">Ephemeral Media Processing</h2>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Temporary buffers created during format remuxing or MP3 audio extraction are isolated by randomized job identifiers and purged automatically within minutes. Full legal guarantees are outlined in our <a href="/privacy-policy" class="text-blue-600 font-semibold hover:underline">privacy policy</a>.
+                </p>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
+                <div class="w-11 h-11 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-blue-600 mb-5">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path>
+                    </svg>
+                </div>
+                <h2 class="text-xl font-bold text-slate-900 mb-3">Marketplace Review &amp; Governance</h2>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    All public builds undergo automated static analysis and manual review by Google Chrome Web Store, Microsoft Edge, and Mozilla Firefox compliance teams, operating within our <a href="/terms" class="text-blue-600 font-semibold hover:underline">acceptable use terms</a>.
+                </p>
+            </div>
+        </section>
+
+        <!-- Permission Governance -->
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-8 lg:p-10 mb-10 space-y-5 text-slate-600 leading-relaxed">
+            <h2 class="text-2xl font-bold text-slate-900">Extension Permission Standards &amp; Data Isolation</h2>
+            <p>
+                Browser extensions operate in a privileged environment, which is why our security standards prohibit broad host-tracking permissions or persistent background listeners. Our client packages invoke active-tab context strictly when initiated by a deliberate user click, storing only local interface preferences inside browser storage.
+            </p>
+            <p>
+                On the server side, media extraction workers run inside isolated execution processes without persistent user identifiers, session cookies, or behavioral analytics databases. Network logs exist solely in volatile rotation buffers to defend against automated denial-of-service abuse, preserving complete anonymity for legitimate users worldwide.
+            </p>
+        </section>
+
+        <!-- Responsible Disclosure -->
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-8 lg:p-10 space-y-4">
+            <h2 class="text-2xl font-bold text-slate-900">Responsible Vulnerability Disclosure</h2>
+            <p class="text-slate-600 text-sm leading-relaxed">
+                We welcome independent security reviews from researchers and users. Read more <a href="/about" class="text-blue-600 font-semibold hover:underline">about our engineering team</a>, or report a suspected security issue directly through our <a href="/contact" class="text-blue-600 font-semibold hover:underline">security and support contact page</a> or via email at <strong>admin@freesoftinc.com</strong>. Valid reports receive prompt triage and remediation within 48 hours.
+            </p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 pt-16 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="md:flex md:items-center md:justify-between">
+                <div class="flex flex-col mb-8 md:mb-0">
+                    <div class="flex items-center gap-4 mb-4">
+                        <img src="images/freesoft-logo.png" alt="FreeSoft INC Logo" width="40" height="40" class="shadow-sm">
+                        <span class="text-2xl font-extrabold text-white">FreeSoft<span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-cyan-400 ml-1">INC.</span></span>
+                    </div>
+                    <p class="text-sm text-slate-400 max-w-md italic border-l-2 border-blue-500 pl-4">
+                        "Engineering intuitive, high-performance software that solves everyday challenges for global users without financial barriers."
+                    </p>
+                </div>
+                <div class="flex flex-col md:items-end text-slate-300">
+                    <p class="text-lg text-white font-medium">Sayab Wazir</p>
+                    <p class="text-sm text-blue-400 mt-1">Lead Developer &amp; Founder</p>
+                    <a href="mailto:admin@freesoftinc.com" class="text-sm text-slate-400 hover:text-white mt-2 transition-colors flex items-center gap-2">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        admin@freesoftinc.com
+                    </a>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-slate-800 pt-8 md:flex md:items-center md:justify-between">
+                <p class="text-sm text-slate-500 text-center md:text-left">&copy; 2026 FreeSoft INC. All rights reserved.</p>
+                <div class="flex flex-wrap justify-center md:justify-end gap-6 text-sm text-slate-400 mt-4 md:mt-0">
+                    <a href="/" class="hover:text-white transition-colors">Home</a>
+                    <a href="/products" class="hover:text-white transition-colors">Products</a>
+                    <a href="/about" class="hover:text-white transition-colors">About</a>
+                    <a href="/security" class="hover:text-white transition-colors">Security</a>
+                    <a href="/contact" class="hover:text-white transition-colors">Contact</a>
+                    <a href="/privacy-policy" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="/terms" class="hover:text-white transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
