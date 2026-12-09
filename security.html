@@ -31,41 +31,47 @@
             background-color: #f8fafc;
             color: #334155;
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            overflow-x: hidden;
         }
     </style>
 </head>
 <body class="antialiased selection:bg-blue-100 selection:text-blue-900">
 
     <!-- Navbar -->
-    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 py-3.5">
-        <div class="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between">
+    <nav class="fixed top-0 left-0 w-full z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 py-3.5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
             <a href="/" class="flex-shrink-0 py-1">
                 <span class="text-2xl font-extrabold tracking-tight text-slate-800">FreeSoft<span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-cyan-500 ml-1">INC.</span></span>
             </a>
-            <div class="flex flex-wrap items-center gap-5 text-sm font-semibold text-slate-600">
+            <div class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-600">
                 <a href="/" class="hover:text-blue-600 transition-colors">Home</a>
                 <a href="/products" class="hover:text-blue-600 transition-colors">Products</a>
                 <a href="/about" class="hover:text-blue-600 transition-colors">About</a>
                 <a href="/security" class="text-blue-600">Security</a>
                 <a href="/contact" class="hover:text-blue-600 transition-colors">Contact</a>
             </div>
+            <button id="mobileMenuBtn" type="button" class="md:hidden text-slate-800 p-2 -mr-1 rounded-lg hover:bg-slate-100 focus:outline-none transition-colors" aria-label="Open navigation menu" aria-expanded="false">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
         </div>
     </nav>
 
-    <main class="max-w-5xl mx-auto px-6 lg:px-8 pt-32 pb-24">
-        <div class="max-w-3xl mb-14">
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 md:pt-32 pb-16 md:pb-24">
+        <div class="max-w-3xl mb-10 md:mb-14">
             <span class="text-xs font-bold uppercase tracking-wider text-blue-600">Trust &amp; Infrastructure</span>
             <h1 class="mt-2 text-3xl md:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
                 Security Architecture &amp; Manifest V3 Standards
             </h1>
-            <p class="mt-5 text-lg text-slate-600 leading-relaxed">
+            <p class="mt-4 md:mt-5 text-base md:text-lg text-slate-600 leading-relaxed">
                 Security at FreeSoft INC. is enforced at the architectural level across our web services and official browser extensions. By avoiding persistent user accounts and minimizing permission scopes, we eliminate entire classes of data exposure.
             </p>
         </div>
 
         <!-- Technical Pillars -->
-        <section class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
-            <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10 md:mb-12">
+            <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm">
                 <div class="w-11 h-11 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-blue-600 mb-5">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
@@ -77,7 +83,7 @@
                 </p>
             </div>
 
-            <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
+            <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm">
                 <div class="w-11 h-11 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-blue-600 mb-5">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
@@ -89,7 +95,7 @@
                 </p>
             </div>
 
-            <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
+            <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm">
                 <div class="w-11 h-11 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-blue-600 mb-5">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4"></path>
@@ -101,7 +107,7 @@
                 </p>
             </div>
 
-            <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
+            <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm">
                 <div class="w-11 h-11 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-blue-600 mb-5">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path>
@@ -115,7 +121,7 @@
         </section>
 
         <!-- Permission Governance -->
-        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-8 lg:p-10 mb-10 space-y-5 text-slate-600 leading-relaxed">
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8 lg:p-10 mb-10 space-y-5 text-slate-600 leading-relaxed">
             <h2 class="text-2xl font-bold text-slate-900">Extension Permission Standards &amp; Data Isolation</h2>
             <p>
                 Browser extensions operate in a privileged environment, which is why our security standards prohibit broad host-tracking permissions or persistent background listeners. Our client packages invoke active-tab context strictly when initiated by a deliberate user click, storing only local interface preferences inside browser storage.
@@ -126,7 +132,7 @@
         </section>
 
         <!-- Responsible Disclosure -->
-        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-8 lg:p-10 space-y-4">
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8 lg:p-10 space-y-4">
             <h2 class="text-2xl font-bold text-slate-900">Responsible Vulnerability Disclosure</h2>
             <p class="text-slate-600 text-sm leading-relaxed">
                 We welcome independent security reviews from researchers and users. Read more <a href="/about" class="text-blue-600 font-semibold hover:underline">about our engineering team</a>, or report a suspected security issue directly through our <a href="/contact" class="text-blue-600 font-semibold hover:underline">security and support contact page</a> or via email at <strong>admin@freesoftinc.com</strong>. Valid reports receive prompt triage and remediation within 48 hours.
@@ -170,5 +176,85 @@
             </div>
         </div>
     </footer>
+
+    <!-- Mobile Sidebar Menu Overlay -->
+    <div id="mobileMenuOverlay" class="fixed inset-0 bg-slate-900/50 z-[100] opacity-0 invisible transition-all duration-300 backdrop-blur-sm md:hidden">
+        <div id="mobileSidebar" class="absolute top-0 right-0 h-full w-4/5 max-w-xs bg-white shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+            <div class="px-5 py-4 border-b border-slate-100 flex justify-between items-center bg-slate-50">
+                <span class="font-extrabold text-xl text-slate-900 tracking-tight">FreeSoft<span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-cyan-500 ml-1">INC.</span></span>
+                <button id="closeMobileMenuBtn" type="button" class="p-2 text-slate-500 hover:text-slate-800 bg-white rounded-full shadow-sm border border-slate-200 transition-colors" aria-label="Close navigation menu">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+            <div class="p-4 flex-1 overflow-y-auto">
+                <p class="text-[11px] uppercase font-bold text-slate-400 tracking-wider mb-2 px-3">Navigation</p>
+                <div class="space-y-1 mb-6">
+                    <a href="/" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-blue-600 transition-colors">
+                        <span>Home</span>
+                        <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                    <a href="/products" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-blue-600 transition-colors">
+                        <span>Products</span>
+                        <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                    <a href="/about" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-blue-600 transition-colors">
+                        <span>About</span>
+                        <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                    <a href="/security" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold bg-blue-50 text-blue-600 border border-blue-100">
+                        <span>Security</span>
+                        <svg class="w-4 h-4 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                    <a href="/contact" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-blue-600 transition-colors">
+                        <span>Contact</span>
+                        <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                </div>
+                <p class="text-[11px] uppercase font-bold text-slate-400 tracking-wider mb-2.5 px-3">Official Tools</p>
+                <div class="space-y-2.5">
+                    <a href="https://highqualitydownloader.com" target="_blank" rel="noopener noreferrer" class="block p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:border-blue-200 hover:bg-blue-50/40 transition-colors">
+                        <span class="block text-[10px] uppercase font-bold text-blue-600 tracking-wider mb-0.5">Web Application</span>
+                        <span class="block text-sm font-bold text-slate-800">HighQuality Downloader</span>
+                        <span class="block text-xs text-slate-500 mt-0.5">Multi-platform HD video &amp; MP3 saver</span>
+                    </a>
+                    <a href="https://chromewebstore.google.com/detail/video-saver-hq-downloader/pabfhkkhccchkcfafalhjgjcpoefnenj" target="_blank" rel="noopener noreferrer" class="block p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:border-blue-200 hover:bg-blue-50/40 transition-colors">
+                        <span class="block text-[10px] uppercase font-bold text-slate-400 tracking-wider mb-0.5">Browser Extension</span>
+                        <span class="block text-sm font-bold text-slate-800">Video Saver Extension</span>
+                        <span class="block text-xs text-slate-500 mt-0.5">Chrome, Edge &amp; Firefox stores</span>
+                    </a>
+                </div>
+            </div>
+            <div class="px-5 py-4 border-t border-slate-100 bg-slate-50/60 flex items-center justify-between text-xs text-slate-500">
+                <a href="/privacy-policy" class="hover:text-blue-600 font-medium">Privacy Policy</a>
+                <span>&bull;</span>
+                <a href="/terms" class="hover:text-blue-600 font-medium">Terms of Service</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function() {
+            var btn = document.getElementById('mobileMenuBtn');
+            var closeBtn = document.getElementById('closeMobileMenuBtn');
+            var overlay = document.getElementById('mobileMenuOverlay');
+            var sidebar = document.getElementById('mobileSidebar');
+            function openMenu() {
+                overlay.classList.remove('opacity-0', 'invisible');
+                sidebar.classList.remove('translate-x-full');
+                btn.setAttribute('aria-expanded', 'true');
+                document.body.style.overflow = 'hidden';
+            }
+            function closeMenu() {
+                overlay.classList.add('opacity-0', 'invisible');
+                sidebar.classList.add('translate-x-full');
+                btn.setAttribute('aria-expanded', 'false');
+                document.body.style.overflow = '';
+            }
+            if (btn) btn.addEventListener('click', openMenu);
+            if (closeBtn) closeBtn.addEventListener('click', closeMenu);
+            if (overlay) overlay.addEventListener('click', function(e) { if (e.target === overlay) closeMenu(); });
+            document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeMenu(); });
+        })();
+    </script>
 </body>
 </html>

@@ -218,9 +218,9 @@
     </div>
 
     <!-- Floating Navbar -->
-    <nav id="mainNav" class="fixed w-full z-50 transition-all duration-500 ease-in-out py-4">
-        <div class="max-w-7xl mx-auto px-6 lg:px-8">
-            <div id="navContainer" class="flex items-center justify-between transition-all duration-500 rounded-full px-4">
+    <nav id="mainNav" class="fixed w-full z-50 transition-all duration-500 ease-in-out py-3.5 md:py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div id="navContainer" class="flex items-center justify-between transition-all duration-500 rounded-full px-3 sm:px-4">
                 
                 <!-- Left: Logo -->
                 <div class="flex-shrink-0 cursor-pointer w-48">
@@ -292,13 +292,13 @@
     </nav>
 
     <!-- Hero Section -->
-    <div id="mission" class="relative hero-bg pt-36 pb-20 lg:pt-44 lg:pb-16 border-b border-slate-200 scroll-mt-24 overflow-hidden">
-        <div class="relative max-w-7xl mx-auto px-6 lg:px-8 text-center animate__animated animate__fadeInUp">
-            <h1 class="text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 mb-6 leading-tight">
+    <div id="mission" class="relative hero-bg pt-28 sm:pt-36 pb-16 sm:pb-20 lg:pt-44 lg:pb-16 border-b border-slate-200 scroll-mt-24 overflow-hidden">
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center animate__animated animate__fadeInUp">
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 mb-5 sm:mb-6 leading-tight">
                 Solving Real-Life Problems. <br/>
                 <span class="text-blue-600">With 100% Free Software.</span>
             </h1>
-            <p class="mt-6 max-w-3xl text-xl text-slate-600 mx-auto mb-10 leading-relaxed">
+            <p class="mt-5 sm:mt-6 max-w-3xl text-base sm:text-xl text-slate-600 mx-auto mb-8 sm:mb-10 leading-relaxed">
                 <strong>Our Mission:</strong> We identify real-life technology problems and engineer reliable, custom free software for professional tools and everyday users worldwide. No hidden fees and no subscriptions, just well-crafted applications built to perform.
             </p>
             
@@ -341,9 +341,15 @@
                 /* Responsive resizing for mobile */
                 @media (max-width: 768px) {
                     .swiper-slide {
-                        width: 320px;
-                        height: 200px;
+                        width: 310px;
+                        height: 194px;
                         border-width: 1.5px;
+                    }
+                }
+                @media (max-width: 390px) {
+                    .swiper-slide {
+                        width: 276px;
+                        height: 172px;
                     }
                 }
             </style>
@@ -426,12 +432,12 @@
                 </div>
                 
                 <!-- Graphic -->
-                <div class="relative rounded-2xl bg-slate-50 p-8 border border-slate-200 shadow-sm animate__animated animate__fadeInRight">
-                    <div class="relative bg-white rounded-xl p-8 text-center shadow-lg border border-slate-100">
+                <div class="relative rounded-2xl bg-slate-50 p-5 sm:p-8 border border-slate-200 shadow-sm animate__animated animate__fadeInRight">
+                    <div class="relative bg-white rounded-xl p-6 sm:p-8 text-center shadow-lg border border-slate-100">
                         <div class="mb-4 text-center">
                             <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider">Select your browser to install</span>
                         </div>
-                        <div class="flex justify-center items-center gap-6 mb-6">
+                        <div class="flex justify-center items-center gap-4 sm:gap-6 mb-6">
                             <a href="https://chromewebstore.google.com/detail/video-saver-hq-downloader/pabfhkkhccchkcfafalhjgjcpoefnenj" target="_blank" class="browser-logo-link transition-all duration-300 grayscale hover:grayscale-0 hover:scale-110" title="Chrome Extension">
                                 <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Google_Chrome_icon_%28February_2022%29.svg" alt="Chrome Logo" width="60" height="60" loading="lazy">
                             </a>
@@ -556,7 +562,7 @@
                 <p class="mt-4 text-lg text-slate-600">Have a question or a feature request? Drop us a message.</p>
             </div>
             
-            <form id="contactForm" class="bg-white p-8 rounded-xl shadow-sm border border-slate-200">
+            <form id="contactForm" class="bg-white p-6 sm:p-8 rounded-xl shadow-sm border border-slate-200">
                 <div class="grid grid-cols-1 gap-6">
                     <div>
                         <label for="name" class="block text-sm font-medium text-slate-700">Full Name</label>
@@ -636,44 +642,69 @@
     </footer>
 
     <!-- Mobile Sidebar Menu Overlay -->
-    <div id="mobileMenuOverlay" class="fixed inset-0 bg-slate-900/50 z-[100] opacity-0 invisible transition-all duration-300 backdrop-blur-sm">
+    <div id="mobileMenuOverlay" class="fixed inset-0 bg-slate-900/50 z-[100] opacity-0 invisible transition-all duration-300 backdrop-blur-sm md:hidden">
         <!-- Sidebar -->
-        <div id="mobileSidebar" class="absolute top-0 right-0 h-full w-4/5 max-w-sm bg-white shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
-            <div class="p-5 border-b border-slate-100 flex justify-between items-center bg-slate-50">
-                <span class="font-black text-xl text-slate-900 tracking-tight">FreeSoft<span class="text-blue-500">INC.</span></span>
-                <button id="closeMobileMenuBtn" class="p-2 text-slate-500 hover:text-slate-800 bg-white rounded-full shadow-sm border border-slate-200">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        <div id="mobileSidebar" class="absolute top-0 right-0 h-full w-4/5 max-w-xs bg-white shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+            <div class="px-5 py-4 border-b border-slate-100 flex justify-between items-center bg-slate-50">
+                <span class="font-extrabold text-xl text-slate-900 tracking-tight">FreeSoft<span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-cyan-500 ml-1">INC.</span></span>
+                <button id="closeMobileMenuBtn" type="button" class="p-2 text-slate-500 hover:text-slate-800 bg-white rounded-full shadow-sm border border-slate-200 transition-colors" aria-label="Close navigation menu">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
                 </button>
             </div>
             <div class="p-4 flex-1 overflow-y-auto">
-                <p class="text-xs uppercase font-bold text-slate-400 tracking-wider mb-4 px-2">Our Products</p>
-                <div class="space-y-3">
-                    <a href="https://highqualitydownloader.com" class="block p-4 rounded-xl border border-slate-100 bg-slate-50 hover:bg-slate-100 transition-colors">
-                        <span class="block text-[10px] uppercase font-bold text-slate-400 tracking-wider mb-1">Official Website</span>
-                        <span class="block text-base font-bold text-slate-800">HighQualityDownloader</span>
+                <p class="text-[11px] uppercase font-bold text-slate-400 tracking-wider mb-2 px-3">Navigation</p>
+                <div class="space-y-1 mb-6">
+                    <a href="/" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold bg-blue-50 text-blue-600 border border-blue-100">
+                        <span>Home</span>
+                        <svg class="w-4 h-4 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                    <a href="/products" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-blue-600 transition-colors">
+                        <span>Products</span>
+                        <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                    <a href="/about" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-blue-600 transition-colors">
+                        <span>About</span>
+                        <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                    <a href="/security" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-blue-600 transition-colors">
+                        <span>Security</span>
+                        <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                    <a href="/contact" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-blue-600 transition-colors">
+                        <span>Contact</span>
+                        <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                </div>
+                <p class="text-[11px] uppercase font-bold text-slate-400 tracking-wider mb-2.5 px-3">Our Products</p>
+                <div class="space-y-2.5">
+                    <a href="https://highqualitydownloader.com" target="_blank" rel="noopener noreferrer" class="block p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:border-blue-200 hover:bg-blue-50/40 transition-colors">
+                        <span class="block text-[10px] uppercase font-bold text-blue-600 tracking-wider mb-0.5">Official Website</span>
+                        <span class="block text-sm font-bold text-slate-800">HighQualityDownloader</span>
                         <span class="block text-xs text-slate-500 mt-0.5">Powered by FreeSoft INC.</span>
                     </a>
-                    <a href="https://chromewebstore.google.com/detail/video-saver-hq-downloader/pabfhkkhccchkcfafalhjgjcpoefnenj" class="block p-4 rounded-xl border border-slate-100 bg-slate-50 hover:bg-slate-100 transition-colors">
-                        <span class="block text-[10px] uppercase font-bold text-slate-400 tracking-wider mb-1">Chrome Extension</span>
-                        <span class="block text-base font-bold text-slate-800">Video Saver - HQ Downloader</span>
+                    <a href="https://chromewebstore.google.com/detail/video-saver-hq-downloader/pabfhkkhccchkcfafalhjgjcpoefnenj" target="_blank" rel="noopener noreferrer" class="block p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:border-blue-200 hover:bg-blue-50/40 transition-colors">
+                        <span class="block text-[10px] uppercase font-bold text-slate-400 tracking-wider mb-0.5">Chrome Extension</span>
+                        <span class="block text-sm font-bold text-slate-800">Video Saver - HQ Downloader</span>
                         <span class="block text-xs text-slate-500 mt-0.5">Powered by FreeSoft INC.</span>
                     </a>
-                    <a href="https://microsoftedge.microsoft.com/addons/detail/ijflihcoofjllabdkghlknlgbffpbbjg" class="block p-4 rounded-xl border border-slate-100 bg-slate-50 hover:bg-slate-100 transition-colors relative">
-                        <span class="absolute top-2 right-2 text-[9px] font-bold text-white bg-blue-500 px-1.5 py-0.5 rounded-full">New</span>
-                        <span class="block text-[10px] uppercase font-bold text-slate-400 tracking-wider mb-1">Edge Extension</span>
-                        <span class="block text-base font-bold text-slate-800">Video Saver - HQ Downloader</span>
+                    <a href="https://microsoftedge.microsoft.com/addons/detail/ijflihcoofjllabdkghlknlgbffpbbjg" target="_blank" rel="noopener noreferrer" class="block p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:border-blue-200 hover:bg-blue-50/40 transition-colors relative">
+                        <span class="absolute top-2.5 right-2.5 text-[9px] font-bold text-white bg-blue-600 px-1.5 py-0.5 rounded-full">New</span>
+                        <span class="block text-[10px] uppercase font-bold text-slate-400 tracking-wider mb-0.5">Edge Extension</span>
+                        <span class="block text-sm font-bold text-slate-800">Video Saver - HQ Downloader</span>
                         <span class="block text-xs text-slate-500 mt-0.5">Powered by FreeSoft INC.</span>
                     </a>
-                    <a href="https://addons.mozilla.org/en-US/firefox/addon/video-saver-hq-downloader/" target="_blank" class="block p-4 rounded-xl border border-slate-100 bg-slate-50 hover:border-blue-200 hover:bg-blue-50 transition-colors relative">
-                        <span class="absolute top-2 right-2 text-[9px] font-bold text-white bg-blue-500 px-1.5 py-0.5 rounded-full">New</span>
-                        <span class="block text-[10px] uppercase font-bold text-slate-400 tracking-wider mb-1">Firefox Extension</span>
-                        <span class="block text-base font-bold text-slate-800">Video Saver - HQ Downloader</span>
+                    <a href="https://addons.mozilla.org/en-US/firefox/addon/video-saver-hq-downloader/" target="_blank" rel="noopener noreferrer" class="block p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:border-blue-200 hover:bg-blue-50/40 transition-colors relative">
+                        <span class="absolute top-2.5 right-2.5 text-[9px] font-bold text-white bg-blue-600 px-1.5 py-0.5 rounded-full">New</span>
+                        <span class="block text-[10px] uppercase font-bold text-slate-400 tracking-wider mb-0.5">Firefox Extension</span>
+                        <span class="block text-sm font-bold text-slate-800">Video Saver - HQ Downloader</span>
                         <span class="block text-xs text-slate-500 mt-0.5">Powered by FreeSoft INC.</span>
                     </a>
                 </div>
             </div>
-            <div class="p-6 border-t border-slate-100 text-center">
-                <p class="text-xs text-slate-400 font-medium">&copy; 2026 FreeSoft INC. All rights reserved.</p>
+            <div class="px-5 py-4 border-t border-slate-100 bg-slate-50/60 flex items-center justify-between text-xs text-slate-500">
+                <a href="/privacy-policy" class="hover:text-blue-600 font-medium">Privacy Policy</a>
+                <span>&bull;</span>
+                <a href="/terms" class="hover:text-blue-600 font-medium">Terms of Service</a>
             </div>
         </div>
     </div>
@@ -870,11 +901,13 @@
             function openMobileMenu() {
                 mobileMenuOverlay.classList.remove('opacity-0', 'invisible');
                 mobileSidebar.classList.remove('translate-x-full');
+                document.body.style.overflow = 'hidden';
             }
             
             function closeMobileMenu() {
                 mobileMenuOverlay.classList.add('opacity-0', 'invisible');
                 mobileSidebar.classList.add('translate-x-full');
+                document.body.style.overflow = '';
             }
             
             if (mobileMenuBtn) mobileMenuBtn.addEventListener('click', openMobileMenu);
