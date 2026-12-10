@@ -1,0 +1,18 @@
+# FreeSoft INC.
+
+FreeSoft INC. (https://freesoftinc.com) is an independent software engineering studio founded by Sayab Wazir that builds high-performance, zero-cost web applications and Manifest V3 browser extensions with strict user privacy and zero paywalls.
+
+## Flagship Software Suite
+- **HighQuality Downloader (Web App & PWA):** https://highqualitydownloader.com
+- **Video Saver - HQ Downloader (Chrome Web Store):** https://chromewebstore.google.com/detail/video-saver-hq-downloader/pabfhkkhccchkcfafalhjgjcpoefnenj
+- **Video Saver - HQ Downloader (Microsoft Edge Add-ons):** https://microsoftedge.microsoft.com/addons/detail/ijflihcoofjllabdkghlknlgbffpbbjg
+- **Video Saver - HQ Downloader (Firefox Browser Add-ons):** https://addons.mozilla.org/en-US/firefox/addon/video-saver-hq-downloader/
+
+## Official Pages
+- Homepage: https://freesoftinc.com/
+- Software Products: https://freesoftinc.com/products
+- About & Engineering Mission: https://freesoftinc.com/about
+- Security Architecture & Manifest V3: https://freesoftinc.com/security
+- Contact & Collaborative Proposals: https://freesoftinc.com/contact
+- Privacy Policy: https://freesoftinc.com/privacy-policy
+- Terms of Service: https://freesoftinc.com/terms
