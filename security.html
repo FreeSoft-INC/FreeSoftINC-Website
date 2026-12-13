@@ -89,7 +89,7 @@
                 Security Architecture &amp; Manifest V3 Standards
             </h1>
             <p class="mt-4 md:mt-5 text-base md:text-lg text-slate-600 leading-relaxed">
-                Security at FreeSoft INC. is enforced at the architectural level across our web services and official browser extensions. By avoiding persistent user accounts and minimizing permission scopes, we eliminate entire classes of data exposure.
+                Security at FreeSoft INC. is enforced through a layered security architecture across our web services and official browser extensions. By avoiding persistent user accounts, adhering to strict Manifest V3 standards, and minimizing permission scopes, we eliminate entire classes of data exposure.
             </p>
         </div>
 
@@ -148,10 +148,27 @@
         <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8 lg:p-10 mb-10 space-y-5 text-slate-600 leading-relaxed">
             <h2 class="text-2xl font-bold text-slate-900">Extension Permission Standards &amp; Data Isolation</h2>
             <p>
-                Browser extensions operate in a privileged environment, which is why our security standards prohibit broad host-tracking permissions or persistent background listeners. Our client packages invoke active-tab context strictly when initiated by a deliberate user click, storing only local interface preferences inside browser storage.
+                Browser extensions operate in a privileged environment, which is why our security architecture and Manifest V3 standards prohibit broad host-tracking permissions or persistent background listeners. Our client packages invoke active-tab context strictly when initiated by a deliberate user click, storing only local interface preferences inside isolated browser storage.
             </p>
             <p>
                 On the server side, media extraction workers run inside isolated execution processes without persistent user identifiers, session cookies, or behavioral analytics databases. Network logs exist solely in volatile rotation buffers to defend against automated denial-of-service abuse, preserving complete anonymity for legitimate users worldwide.
+            </p>
+            <p>
+                All temporary filesystem paths created during stream muxing or audio transcoding enforce strict non-executable permissions and randomized UUID naming conventions. An automated background reaper purges completed or abandoned job artifacts every few minutes, ensuring that transient media payloads never accumulate on disk or persist across server restarts.
+            </p>
+        </section>
+
+        <!-- Infrastructure Hardening & Dependency Governance -->
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8 lg:p-10 mb-10 space-y-5 text-slate-600 leading-relaxed">
+            <h2 class="text-2xl font-bold text-slate-900">Infrastructure Hardening &amp; Dependency Auditing</h2>
+            <p>
+                Maintaining dependable security standards requires continuous verification beyond initial code deployment. Our production servers operate behind hardened firewall rules, strict HTTP security headers, and automated TLS certificate renewal, ensuring every request between client browsers and backend nodes remains encrypted end to end.
+            </p>
+            <p>
+                Third-party libraries and runtime dependencies across our web applications are pinned and audited regularly to mitigate supply-chain risks. Inside our browser extension builds, we enforce self-contained asset packaging with zero external script evaluation, preventing remote code injection and guaranteeing that the exact code reviewed by marketplace auditors is what executes on user devices.
+            </p>
+            <p>
+                In addition, origin servers restrict administrative access to key-authenticated channels and isolate public HTTP traffic through reverse-proxy rate limiters. This defense-in-depth architecture protects service availability during traffic spikes while shielding internal worker processes from malformed payloads and automated scanning probes.
             </p>
         </section>
 
@@ -160,6 +177,9 @@
             <h2 class="text-2xl font-bold text-slate-900">Responsible Vulnerability Disclosure</h2>
             <p class="text-slate-600 text-sm leading-relaxed">
                 We welcome independent security reviews from researchers and users. Read more <a href="/about" class="text-blue-600 font-semibold hover:underline">about our engineering team</a>, or report a suspected security issue directly through our <a href="/contact" class="text-blue-600 font-semibold hover:underline">security and support contact page</a> or via email at <strong>admin@freesoftinc.com</strong>. Valid reports receive prompt triage and remediation within 48 hours.
+            </p>
+            <p class="text-slate-600 text-sm leading-relaxed">
+                When submitting a vulnerability report covering any component of our architecture, please include reproduction steps, affected endpoint or extension version numbers, and proof-of-concept observations without disrupting live traffic for other users. Our engineering desk acknowledges validated disclosures promptly and coordinates transparent patches across affected channels.
             </p>
         </section>
     </main>
